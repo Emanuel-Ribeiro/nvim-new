@@ -1,0 +1,1841 @@
+
+sourcing "nvim_exec2()"
+finished sourcing nvim_exec2()
+Executing TermResponse Autocommands for "*"
+autocommand <Lua 79: vim/_core/defaults:919>
+
+Executing TermResponse Autocommands for "*"
+autocommand <Lua 79: vim/_core/defaults:919>
+
+sourcing "/opt/nvim-linux-x86_64/share/nvim/runtime/ftplugin.vim"
+finished sourcing /opt/nvim-linux-x86_64/share/nvim/runtime/ftplugin.vim
+sourcing "/opt/nvim-linux-x86_64/share/nvim/runtime/indent.vim"
+finished sourcing /opt/nvim-linux-x86_64/share/nvim/runtime/indent.vim
+could not source "/etc/xdg/xdg-ubuntu/nvim/sysinit.vim"
+could not source "/etc/xdg/nvim/sysinit.vim"
+could not source "$VIM/sysinit.vim"
+sourcing "/home/toor/.config/nvim/init.lua"
+finished sourcing /home/toor/.config/nvim/init.lua
+sourcing "/opt/nvim-linux-x86_64/share/nvim/runtime/filetype.lua"
+line 0: sourcing "nvim_exec2() called at /opt/nvim-linux-x86_64/share/nvim/runtime/filetype.lua:0"
+not found in runtime path: "ftdetect/*.{vim,lua}"
+finished sourcing nvim_exec2() called at /opt/nvim-linux-x86_64/share/nvim/runtime/filetype.lua:0
+continuing in /opt/nvim-linux-x86_64/share/nvim/runtime/filetype.lua
+finished sourcing /opt/nvim-linux-x86_64/share/nvim/runtime/filetype.lua
+sourcing "/opt/nvim-linux-x86_64/share/nvim/runtime/syntax/syntax.vim"
+line 20: sourcing "/opt/nvim-linux-x86_64/share/nvim/runtime/syntax/synload.vim"
+finished sourcing /opt/nvim-linux-x86_64/share/nvim/runtime/syntax/synload.vim
+continuing in /opt/nvim-linux-x86_64/share/nvim/runtime/syntax/syntax.vim
+Executing FileType Autocommands for "*"
+autocommand if !exists('b:ts_highlight') | 0verbose exe "set syntax=" . expand("<amatch>") | endif
+
+finished sourcing /opt/nvim-linux-x86_64/share/nvim/runtime/syntax/syntax.vim
+sourcing "/home/toor/.config/nvim/plugin/colors.lua"
+finished sourcing /home/toor/.config/nvim/plugin/colors.lua
+sourcing "/home/toor/.config/nvim/plugin/diagnostics.lua"
+finished sourcing /home/toor/.config/nvim/plugin/diagnostics.lua
+sourcing "/home/toor/.config/nvim/plugin/pack.lua"
+not found in 'packpath': "pack/*/start/gruvbox.nvim"
+not found in 'packpath': "pack/*/start/nvim-treesitter"
+line 0: sourcing "/home/toor/.local/share/nvim/site/pack/core/opt/nvim-treesitter/plugin/filetypes.lua"
+finished sourcing /home/toor/.local/share/nvim/site/pack/core/opt/nvim-treesitter/plugin/filetypes.lua
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "/home/toor/.local/share/nvim/site/pack/core/opt/nvim-treesitter/plugin/nvim-treesitter.lua"
+finished sourcing /home/toor/.local/share/nvim/site/pack/core/opt/nvim-treesitter/plugin/nvim-treesitter.lua
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "/home/toor/.local/share/nvim/site/pack/core/opt/nvim-treesitter/plugin/query_predicates.lua"
+finished sourcing /home/toor/.local/share/nvim/site/pack/core/opt/nvim-treesitter/plugin/query_predicates.lua
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+not found in 'packpath': "pack/*/start/plenary.nvim"
+line 0: sourcing "/home/toor/.local/share/nvim/site/pack/core/opt/plenary.nvim/plugin/plenary.vim"
+finished sourcing /home/toor/.local/share/nvim/site/pack/core/opt/plenary.nvim/plugin/plenary.vim
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+not found in 'packpath': "pack/*/start/telescope.nvim"
+line 0: sourcing "/home/toor/.local/share/nvim/site/pack/core/opt/telescope.nvim/plugin/telescope.lua"
+finished sourcing /home/toor/.local/share/nvim/site/pack/core/opt/telescope.nvim/plugin/telescope.lua
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+not found in 'packpath': "pack/*/start/vim-fugitive"
+line 0: sourcing "/home/toor/.local/share/nvim/site/pack/core/opt/vim-fugitive/plugin/fugitive.vim"
+finished sourcing /home/toor/.local/share/nvim/site/pack/core/opt/vim-fugitive/plugin/fugitive.vim
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "/home/toor/.local/share/nvim/site/pack/core/opt/vim-fugitive/ftdetect/fugitive.vim"
+finished sourcing /home/toor/.local/share/nvim/site/pack/core/opt/vim-fugitive/ftdetect/fugitive.vim
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+not found in 'packpath': "pack/*/start/gitsigns.nvim"
+line 0: sourcing "/home/toor/.local/share/nvim/site/pack/core/opt/gitsigns.nvim/plugin/gitsigns.lua"
+finished sourcing /home/toor/.local/share/nvim/site/pack/core/opt/gitsigns.nvim/plugin/gitsigns.lua
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+not found in 'packpath': "pack/*/start/undotree"
+line 0: sourcing "/home/toor/.local/share/nvim/site/pack/core/opt/undotree/plugin/undotree.vim"
+finished sourcing /home/toor/.local/share/nvim/site/pack/core/opt/undotree/plugin/undotree.vim
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+not found in 'packpath': "pack/*/start/trouble.nvim"
+not found in 'packpath': "pack/*/start/snacks.nvim"
+line 0: sourcing "/home/toor/.local/share/nvim/site/pack/core/opt/snacks.nvim/plugin/snacks.lua"
+finished sourcing /home/toor/.local/share/nvim/site/pack/core/opt/snacks.nvim/plugin/snacks.lua
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+not found in 'packpath': "pack/*/start/blink.lib"
+not found in 'packpath': "pack/*/start/blink.cmp"
+line 0: sourcing "/home/toor/.local/share/nvim/site/pack/core/opt/blink.cmp/plugin/blink-cmp.lua"
+finished sourcing /home/toor/.local/share/nvim/site/pack/core/opt/blink.cmp/plugin/blink-cmp.lua
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+not found in 'packpath': "pack/*/start/toggleterm.nvim"
+not found in 'packpath': "pack/*/start/conform.nvim"
+line 0: sourcing "/home/toor/.local/share/nvim/site/pack/core/opt/conform.nvim/plugin/conform.lua"
+finished sourcing /home/toor/.local/share/nvim/site/pack/core/opt/conform.nvim/plugin/conform.lua
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+not found in 'packpath': "pack/*/start/kubectl.nvim"
+not found in 'packpath': "pack/*/start/nvim-lint"
+not found in 'packpath': "pack/*/start/lualine.nvim"
+not found in 'packpath': "pack/*/start/zen-mode.nvim"
+line 0: sourcing "/home/toor/.local/share/nvim/site/pack/core/opt/zen-mode.nvim/plugin/zen-mode.vim"
+finished sourcing /home/toor/.local/share/nvim/site/pack/core/opt/zen-mode.nvim/plugin/zen-mode.vim
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "/home/toor/.local/share/nvim/site/pack/core/opt/gruvbox.nvim/colors/gruvbox.lua"
+finished sourcing /home/toor/.local/share/nvim/site/pack/core/opt/gruvbox.nvim/colors/gruvbox.lua
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+Executing ColorScheme Autocommands for "*"
+autocommand <Lua 106: ~/.local/share/nvim/site/pack/core/opt/gitsigns.nvim/lua/gitsigns/highlight.lua:298>
+
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+--- Autocommands ---
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+--- Autocommands ---
+lualine  BufEnter
+    *         lua require'lualine.components.branch.git_branch'.find_git_dir()
+	Last set from ~/.local/share/nvim/site/pack/core/opt/lualine.nvim/lua/lualine/utils/utils.lua line 98
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+--- Autocommands ---
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+--- Autocommands ---
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+                                                     Error in /home/toor/.config/nvim/plugin/pack.lua:
+E5113: Lua chunk: /home/toor/.config/nvim/lua/plugins/treesitter.lua:1: module 'nvim-treesitter.configs' not found:
+	no field package.preload['nvim-treesitter.configs']
+	no file './nvim-treesitter/configs.lua'
+	no file '/home/runner/work/neovim/neovim/.deps/usr/share/luajit-2.1/nvim-treesitter/configs.lua'
+	no file '/usr/local/share/lua/5.1/nvim-treesitter/configs.lua'
+	no file '/usr/local/share/lua/5.1/nvim-treesitter/configs/init.lua'
+	no file '/home/runner/work/neovim/neovim/.deps/usr/share/lua/5.1/nvim-treesitter/configs.lua'
+	no file '/home/runner/work/neovim/neovim/.deps/usr/share/lua/5.1/nvim-treesitter/configs/init.lua'
+	no file './nvim-treesitter/configs.so'
+	no file '/usr/local/lib/lua/5.1/nvim-treesitter/configs.so'
+	no file '/home/runner/work/neovim/neovim/.deps/usr/lib/lua/5.1/nvim-treesitter/configs.so'
+	no file '/usr/local/lib/lua/5.1/loadall.so'
+	no file './nvim-treesitter.so'
+	no file '/usr/local/lib/lua/5.1/nvim-treesitter.so'
+	no file '/home/runner/work/neovim/neovim/.deps/usr/lib/lua/5.1/nvim-treesitter.so'
+	no file '/usr/local/lib/lua/5.1/loadall.so'
+stack traceback:
+	[C]: in function 'require'
+	/home/toor/.config/nvim/lua/plugins/treesitter.lua:1: in main chunk
+	[C]: in function 'require'
+	/home/toor/.config/nvim/plugin/pack.lua:56: in main chunk
+finished sourcing /home/toor/.config/nvim/plugin/pack.lua
+sourcing "/opt/nvim-linux-x86_64/share/nvim/runtime/plugin/gzip.vim"
+finished sourcing /opt/nvim-linux-x86_64/share/nvim/runtime/plugin/gzip.vim
+sourcing "/opt/nvim-linux-x86_64/share/nvim/runtime/plugin/matchit.vim"
+not found in 'packpath': "pack/*/start/matchit"
+line 3: sourcing "/opt/nvim-linux-x86_64/share/nvim/runtime/pack/dist/opt/matchit/plugin/matchit.vim"
+finished sourcing /opt/nvim-linux-x86_64/share/nvim/runtime/pack/dist/opt/matchit/plugin/matchit.vim
+continuing in /opt/nvim-linux-x86_64/share/nvim/runtime/plugin/matchit.vim
+finished sourcing /opt/nvim-linux-x86_64/share/nvim/runtime/plugin/matchit.vim
+sourcing "/opt/nvim-linux-x86_64/share/nvim/runtime/plugin/matchparen.vim"
+finished sourcing /opt/nvim-linux-x86_64/share/nvim/runtime/plugin/matchparen.vim
+sourcing "/opt/nvim-linux-x86_64/share/nvim/runtime/plugin/netrwPlugin.vim"
+not found in 'packpath': "pack/*/start/netrw"
+line 7: sourcing "/opt/nvim-linux-x86_64/share/nvim/runtime/pack/dist/opt/netrw/plugin/netrwPlugin.vim"
+finished sourcing /opt/nvim-linux-x86_64/share/nvim/runtime/pack/dist/opt/netrw/plugin/netrwPlugin.vim
+continuing in /opt/nvim-linux-x86_64/share/nvim/runtime/plugin/netrwPlugin.vim
+finished sourcing /opt/nvim-linux-x86_64/share/nvim/runtime/plugin/netrwPlugin.vim
+sourcing "/opt/nvim-linux-x86_64/share/nvim/runtime/plugin/rplugin.vim"
+finished sourcing /opt/nvim-linux-x86_64/share/nvim/runtime/plugin/rplugin.vim
+sourcing "/opt/nvim-linux-x86_64/share/nvim/runtime/plugin/tarPlugin.vim"
+finished sourcing /opt/nvim-linux-x86_64/share/nvim/runtime/plugin/tarPlugin.vim
+sourcing "/opt/nvim-linux-x86_64/share/nvim/runtime/plugin/tutor.vim"
+finished sourcing /opt/nvim-linux-x86_64/share/nvim/runtime/plugin/tutor.vim
+sourcing "/opt/nvim-linux-x86_64/share/nvim/runtime/plugin/zipPlugin.vim"
+finished sourcing /opt/nvim-linux-x86_64/share/nvim/runtime/plugin/zipPlugin.vim
+sourcing "/opt/nvim-linux-x86_64/share/nvim/runtime/plugin/editorconfig.lua"
+finished sourcing /opt/nvim-linux-x86_64/share/nvim/runtime/plugin/editorconfig.lua
+sourcing "/opt/nvim-linux-x86_64/share/nvim/runtime/plugin/man.lua"
+finished sourcing /opt/nvim-linux-x86_64/share/nvim/runtime/plugin/man.lua
+sourcing "/opt/nvim-linux-x86_64/share/nvim/runtime/plugin/net.lua"
+finished sourcing /opt/nvim-linux-x86_64/share/nvim/runtime/plugin/net.lua
+sourcing "/opt/nvim-linux-x86_64/share/nvim/runtime/plugin/osc52.lua"
+finished sourcing /opt/nvim-linux-x86_64/share/nvim/runtime/plugin/osc52.lua
+sourcing "/opt/nvim-linux-x86_64/share/nvim/runtime/plugin/shada.lua"
+finished sourcing /opt/nvim-linux-x86_64/share/nvim/runtime/plugin/shada.lua
+sourcing "/opt/nvim-linux-x86_64/share/nvim/runtime/plugin/spellfile.lua"
+finished sourcing /opt/nvim-linux-x86_64/share/nvim/runtime/plugin/spellfile.lua
+not found in 'packpath': "pack/*/start/*"
+not found in 'packpath': "start/*"
+not found in runtime path: "plugin/**/*"
+Reading ShaDa file "/home/toor/.local/state/nvim/shada/main.shada" info marks oldfiles
+Executing BufWinEnter Autocommands for "*"
+autocommand autocmd SafeState * ++once call s:Highlight_Matching_Pair()
+
+Executing BufEnter Autocommands for "*"
+autocommand <Lua 121: ~/.local/share/nvim/site/pack/core/opt/blink.lib/lua/blink/lib/config.lua:38>
+
+Executing BufEnter Autocommands for "*"
+autocommand lua require'lualine.components.branch.git_branch'.find_git_dir()
+
+autocommand lua require'lualine.components.diff.git_diff'.update_diff_args()
+
+Executing BufEnter Autocommands for "*"
+autocommand call v:lua.require'lualine'.refresh({'kind': 'window', 'place': ['statusline'], 'trigger': 'autocmd'})
+
+Executing BufEnter Autocommands for "*"
+autocommand <Lua 139: ~/.config/nvim/lua/plugins/lint.lua:12>
+
+Executing BufEnter Autocommands for "*"
+autocommand <Lua 140: ~/.local/share/nvim/site/pack/core/opt/snacks.nvim/lua/snacks/init.lua:190>
+
+Executing BufEnter Autocommands for "*"
+autocommand sil call s:LocalBrowse(expand("<amatch>"))
+
+Executing VimEnter Autocommands for "*"
+autocommand <Lua 80: vim/_core/defaults:952>
+
+autocommand <Lua 81: vim/_core/defaults:824>
+
+Executing VimEnter Autocommands for "*"
+autocommand sil call s:VimEnter(expand("<amatch>"))
+
+Executing UIEnter Autocommands for "*"
+autocommand <Lua 116: ~/.local/share/nvim/site/pack/core/opt/blink.lib/lua/blink/lib/log.lua:5>
+
+autocommand <Lua 119: ~/.local/share/nvim/site/pack/core/opt/blink.lib/lua/blink/lib/log.lua:299>
+
+Executing UIEnter Autocommands for "*"
+autocommand <Lua 144: ~/.local/share/nvim/site/pack/core/opt/snacks.nvim/lua/snacks/init.lua:190>
+
+Executing UIEnter Autocommands for "*"
+autocommand <Lua 156: /opt/nvim-linux-x86_64/share/nvim/runtime/plugin/osc52.lua:8>
+
+Executing SafeState Autocommands for "*"
+autocommand call s:Highlight_Matching_Pair()
+
+sourcing "nvim_exec2()"
+finished sourcing nvim_exec2()
+sourcing "nvim_exec2()"
+finished sourcing nvim_exec2()
+sourcing "nvim_exec2()"
+finished sourcing nvim_exec2()
+
+
+--- Terminal info --- {{{
+&term: tmux-256color
+using terminfo database
+
+Boolean capabilities:
+  back_color_erase: false
+  truecolor ('Tc' or 'RGB'): false
+  extended underline ('Su'): false
+
+Numeric capabilities: (-1 for unknown)
+  lines: 24
+  columns: 80
+  max_colors: 80
+
+String capabilities:
+  carriage_return                 = ^M
+  change_scroll_region            = ^[[%i%p1%d;%p2%dr
+  clear_screen                    = ^[[H^[[J
+  clr_eol                         = ^[[K
+  clr_eos                         = ^[[J
+  cursor_address                  = ^[[%i%p1%d;%p2%dH
+  cursor_down                     = ^@
+  cursor_invisible                = ^[[?25l
+  cursor_left                     = ^H
+  cursor_home                     = ^[[H
+  cursor_normal                   = ^[[34h^[[?25h
+  cursor_up                       = ^[M
+  cursor_right                    = ^[[C
+  delete_line                     = ^[[M
+  enter_blink_mode                = ^[[5m
+  enter_bold_mode                 = ^[[1m
+  enter_ca_mode                   = ^[[?1049h
+  enter_dim_mode                  = ^[[2m
+  enter_italics_mode              = ^[[3m
+  enter_reverse_mode              = ^[[7m
+  enter_secure_mode               = ^[[8m
+  enter_standout_mode             = ^[[7m
+  enter_underline_mode            = ^[[4m
+  exit_attribute_mode             = ^[[m^O
+  exit_ca_mode                    = ^[[?1049l
+  from_status_line                = ^G
+  insert_line                     = ^[[L
+  keypad_local                    = ^[[?1l^[>
+  keypad_xmit                     = ^[[?1h^[=
+  parm_delete_line                = ^[[%p1%dM
+  parm_down_cursor                = ^[[%p1%dB
+  parm_insert_line                = ^[[%p1%dL
+  parm_left_cursor                = ^[[%p1%dD
+  parm_right_cursor               = ^[[%p1%dC
+  parm_up_cursor                  = ^[[%p1%dA
+  set_a_background                = ^[[%?%p1%{8}%<%t4%p1%d%e%p1%{16}%<%t10%p1%{8}%-%d%e48;5;%p1%d%;m
+  set_a_foreground                = ^[[%?%p1%{8}%<%t3%p1%d%e%p1%{16}%<%t9%p1%{8}%-%d%e38;5;%p1%d%;m
+  set_attributes                  = ^[[0%?%p6%t;1%;%?%p2%t;4%;%?%p1%p3%|%t;7%;%?%p4%t;5%;%?%p5%t;2%;%?%p7%t;8%;m%?%p9%t^N%e^O%;
+  to_status_line                  = ^[]0;
+  reset_cursor_style (Se)         = ^[[2 q
+  set_cursor_style (Ss)           = ^[[%p1%d q
+  enter_strikethrough_mode (smxx) = ^[[9m
+  set_rgb_foreground (setrgbf)    = ^[[38;2;%p1%d;%p2%d;%p3%dm
+  set_rgb_background (setrgbb)    = ^[[48;2;%p1%d;%p2%d;%p3%dm
+  set_cursor_color (Cs)           = ^[]12;%p1%s^G
+  reset_cursor_color (Cr)         = ^[]112^G
+  set_underline_style (Smulx)     = ^[[4:%p1%dm
+  key_btab                        = ^[[Z
+  key_dc                          = ^[[3~, key_sdc = ^[[3;2~
+  key_end                         = ^[[4~, key_send = ^[[1;2F
+  key_home                        = ^[[1~, key_shome = ^[[1;2H
+  key_ic                          = ^[[2~, key_sic = ^[[2;2~
+  key_npage                       = ^[[6~
+  key_ppage                       = ^[[5~
+  key_left                        = ^[OD, key_sleft = ^[[1;2D
+  key_right                       = ^[OC, key_sright = ^[[1;2C
+  key_f2                          = ^[OQ
+  key_f3                          = ^[OR
+  key_f4                          = ^[OS
+  key_f5                          = ^[[15~
+  key_f6                          = ^[[17~
+  key_f7                          = ^[[18~
+  key_f8                          = ^[[19~
+  key_f9                          = ^[[20~
+  key_f10                         = ^[[21~
+  key_f11                         = ^[[23~
+  key_f12                         = ^[[24~
+  key_f13                         = ^[[1;2P
+  key_f14                         = ^[[1;2Q
+  key_f15                         = ^[[1;2R
+  key_f16                         = ^[[1;2S
+  key_f17                         = ^[[15;2~
+  key_f18                         = ^[[17;2~
+  key_f19                         = ^[[18;2~
+  key_f20                         = ^[[19;2~
+  key_f21                         = ^[[20;2~
+  key_f22                         = ^[[21;2~
+  key_f23                         = ^[[23;2~
+  key_f24                         = ^[[24;2~
+  key_f25                         = ^[[1;5P
+  key_f26                         = ^[[1;5Q
+  key_f27                         = ^[[1;5R
+  key_f28                         = ^[[1;5S
+  key_f29                         = ^[[15;5~
+  key_f30                         = ^[[17;5~
+  key_f31                         = ^[[18;5~
+  key_f32                         = ^[[19;5~
+  key_f33                         = ^[[20;5~
+  key_f34                         = ^[[21;5~
+  key_f35                         = ^[[23;5~
+  key_f36                         = ^[[24;5~
+  key_f37                         = ^[[1;6P
+  key_f38                         = ^[[1;6Q
+  key_f39                         = ^[[1;6R
+  key_f40                         = ^[[1;6S
+  key_f41                         = ^[[15;6~
+  key_f42                         = ^[[17;6~
+  key_f43                         = ^[[18;6~
+  key_f44                         = ^[[19;6~
+  key_f45                         = ^[[20;6~
+  key_f46                         = ^[[21;6~
+  key_f47                         = ^[[23;6~
+  key_f48                         = ^[[24;6~
+  key_f49                         = ^[[1;3P
+  key_f50                         = ^[[1;3Q
+  key_f51                         = ^[[1;3R
+  key_f52                         = ^[[1;3S
+  key_f53                         = ^[[15;3~
+  key_f54                         = ^[[17;3~
+  key_f55                         = ^[[18;3~
+  key_f56                         = ^[[19;3~
+  key_f57                         = ^[[20;3~
+  key_f58                         = ^[[21;3~
+  key_f59                         = ^[[23;3~
+  key_f60                         = ^[[24;3~
+  key_f61                         = ^[[1;4P
+  key_f62                         = ^[[1;4Q
+  key_f63                         = ^[[1;4R
+}}}
+
+Executing TermResponse Autocommands for "*"
+autocommand <Lua 119: /opt/nvim-linux-x86_64/share/nvim/runtime/plugin/osc52.lua:39>
+
+Executing ModeChanged Autocommands for "*"
+autocommand <Lua 120: ~/.local/share/nvim/site/pack/core/opt/blink.lib/lua/blink/lib/config.lua:34>
+
+Executing ModeChanged Autocommands for "*"
+autocommand call v:lua.require'lualine'.refresh({'kind': 'window', 'place': ['statusline'], 'trigger': 'autocmd'})
+
+
+Executing VimLeavePre Autocommands for "*"
+autocommand <Lua 85: /opt/nvim-linux-x86_64/share/nvim/runtime/lua/vim/lsp.lua:1180>
+
+Writing ShaDa file "/home/toor/.local/state/nvim/shada/main.shada"
+Executing UILeave Autocommands for "*"
+autocommand <Lua 157: /opt/nvim-linux-x86_64/share/nvim/runtime/plugin/osc52.lua:99>
+
+sourcing "nvim_exec2()"
+finished sourcing nvim_exec2()
+Executing TermResponse Autocommands for "*"
+autocommand <Lua 79: vim/_core/defaults:919>
+
+Executing TermResponse Autocommands for "*"
+autocommand <Lua 79: vim/_core/defaults:919>
+
+sourcing "/opt/nvim-linux-x86_64/share/nvim/runtime/ftplugin.vim"
+finished sourcing /opt/nvim-linux-x86_64/share/nvim/runtime/ftplugin.vim
+sourcing "/opt/nvim-linux-x86_64/share/nvim/runtime/indent.vim"
+finished sourcing /opt/nvim-linux-x86_64/share/nvim/runtime/indent.vim
+could not source "/etc/xdg/xdg-ubuntu/nvim/sysinit.vim"
+could not source "/etc/xdg/nvim/sysinit.vim"
+could not source "$VIM/sysinit.vim"
+sourcing "/home/toor/.config/nvim/init.lua"
+finished sourcing /home/toor/.config/nvim/init.lua
+sourcing "/opt/nvim-linux-x86_64/share/nvim/runtime/filetype.lua"
+line 0: sourcing "nvim_exec2() called at /opt/nvim-linux-x86_64/share/nvim/runtime/filetype.lua:0"
+not found in runtime path: "ftdetect/*.{vim,lua}"
+finished sourcing nvim_exec2() called at /opt/nvim-linux-x86_64/share/nvim/runtime/filetype.lua:0
+continuing in /opt/nvim-linux-x86_64/share/nvim/runtime/filetype.lua
+finished sourcing /opt/nvim-linux-x86_64/share/nvim/runtime/filetype.lua
+sourcing "/opt/nvim-linux-x86_64/share/nvim/runtime/syntax/syntax.vim"
+line 20: sourcing "/opt/nvim-linux-x86_64/share/nvim/runtime/syntax/synload.vim"
+finished sourcing /opt/nvim-linux-x86_64/share/nvim/runtime/syntax/synload.vim
+continuing in /opt/nvim-linux-x86_64/share/nvim/runtime/syntax/syntax.vim
+Executing FileType Autocommands for "*"
+autocommand if !exists('b:ts_highlight') | 0verbose exe "set syntax=" . expand("<amatch>") | endif
+
+finished sourcing /opt/nvim-linux-x86_64/share/nvim/runtime/syntax/syntax.vim
+sourcing "/home/toor/.config/nvim/plugin/colors.lua"
+finished sourcing /home/toor/.config/nvim/plugin/colors.lua
+sourcing "/home/toor/.config/nvim/plugin/diagnostics.lua"
+finished sourcing /home/toor/.config/nvim/plugin/diagnostics.lua
+sourcing "/home/toor/.config/nvim/plugin/pack.lua"
+not found in 'packpath': "pack/*/start/gruvbox.nvim"
+not found in 'packpath': "pack/*/start/nvim-treesitter"
+line 0: sourcing "/home/toor/.local/share/nvim/site/pack/core/opt/nvim-treesitter/plugin/filetypes.lua"
+finished sourcing /home/toor/.local/share/nvim/site/pack/core/opt/nvim-treesitter/plugin/filetypes.lua
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "/home/toor/.local/share/nvim/site/pack/core/opt/nvim-treesitter/plugin/nvim-treesitter.lua"
+finished sourcing /home/toor/.local/share/nvim/site/pack/core/opt/nvim-treesitter/plugin/nvim-treesitter.lua
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "/home/toor/.local/share/nvim/site/pack/core/opt/nvim-treesitter/plugin/query_predicates.lua"
+finished sourcing /home/toor/.local/share/nvim/site/pack/core/opt/nvim-treesitter/plugin/query_predicates.lua
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+not found in 'packpath': "pack/*/start/plenary.nvim"
+line 0: sourcing "/home/toor/.local/share/nvim/site/pack/core/opt/plenary.nvim/plugin/plenary.vim"
+finished sourcing /home/toor/.local/share/nvim/site/pack/core/opt/plenary.nvim/plugin/plenary.vim
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+not found in 'packpath': "pack/*/start/telescope.nvim"
+line 0: sourcing "/home/toor/.local/share/nvim/site/pack/core/opt/telescope.nvim/plugin/telescope.lua"
+finished sourcing /home/toor/.local/share/nvim/site/pack/core/opt/telescope.nvim/plugin/telescope.lua
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+not found in 'packpath': "pack/*/start/vim-fugitive"
+line 0: sourcing "/home/toor/.local/share/nvim/site/pack/core/opt/vim-fugitive/plugin/fugitive.vim"
+finished sourcing /home/toor/.local/share/nvim/site/pack/core/opt/vim-fugitive/plugin/fugitive.vim
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "/home/toor/.local/share/nvim/site/pack/core/opt/vim-fugitive/ftdetect/fugitive.vim"
+finished sourcing /home/toor/.local/share/nvim/site/pack/core/opt/vim-fugitive/ftdetect/fugitive.vim
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+not found in 'packpath': "pack/*/start/gitsigns.nvim"
+line 0: sourcing "/home/toor/.local/share/nvim/site/pack/core/opt/gitsigns.nvim/plugin/gitsigns.lua"
+finished sourcing /home/toor/.local/share/nvim/site/pack/core/opt/gitsigns.nvim/plugin/gitsigns.lua
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+not found in 'packpath': "pack/*/start/undotree"
+line 0: sourcing "/home/toor/.local/share/nvim/site/pack/core/opt/undotree/plugin/undotree.vim"
+finished sourcing /home/toor/.local/share/nvim/site/pack/core/opt/undotree/plugin/undotree.vim
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+not found in 'packpath': "pack/*/start/trouble.nvim"
+not found in 'packpath': "pack/*/start/snacks.nvim"
+line 0: sourcing "/home/toor/.local/share/nvim/site/pack/core/opt/snacks.nvim/plugin/snacks.lua"
+finished sourcing /home/toor/.local/share/nvim/site/pack/core/opt/snacks.nvim/plugin/snacks.lua
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+not found in 'packpath': "pack/*/start/blink.lib"
+not found in 'packpath': "pack/*/start/blink.cmp"
+line 0: sourcing "/home/toor/.local/share/nvim/site/pack/core/opt/blink.cmp/plugin/blink-cmp.lua"
+finished sourcing /home/toor/.local/share/nvim/site/pack/core/opt/blink.cmp/plugin/blink-cmp.lua
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+not found in 'packpath': "pack/*/start/toggleterm.nvim"
+not found in 'packpath': "pack/*/start/conform.nvim"
+line 0: sourcing "/home/toor/.local/share/nvim/site/pack/core/opt/conform.nvim/plugin/conform.lua"
+finished sourcing /home/toor/.local/share/nvim/site/pack/core/opt/conform.nvim/plugin/conform.lua
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+not found in 'packpath': "pack/*/start/kubectl.nvim"
+not found in 'packpath': "pack/*/start/nvim-lint"
+not found in 'packpath': "pack/*/start/lualine.nvim"
+not found in 'packpath': "pack/*/start/zen-mode.nvim"
+line 0: sourcing "/home/toor/.local/share/nvim/site/pack/core/opt/zen-mode.nvim/plugin/zen-mode.vim"
+finished sourcing /home/toor/.local/share/nvim/site/pack/core/opt/zen-mode.nvim/plugin/zen-mode.vim
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "/home/toor/.local/share/nvim/site/pack/core/opt/gruvbox.nvim/colors/gruvbox.lua"
+finished sourcing /home/toor/.local/share/nvim/site/pack/core/opt/gruvbox.nvim/colors/gruvbox.lua
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+Executing ColorScheme Autocommands for "*"
+autocommand <Lua 106: ~/.local/share/nvim/site/pack/core/opt/gitsigns.nvim/lua/gitsigns/highlight.lua:298>
+
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+--- Autocommands ---
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+--- Autocommands ---
+lualine  BufEnter
+    *         lua require'lualine.components.branch.git_branch'.find_git_dir()
+	Last set from ~/.local/share/nvim/site/pack/core/opt/lualine.nvim/lua/lualine/utils/utils.lua line 98
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+--- Autocommands ---
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+--- Autocommands ---
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+                                                     Error in /home/toor/.config/nvim/plugin/pack.lua:
+E5113: Lua chunk: /home/toor/.config/nvim/lua/plugins/treesitter.lua:1: module 'nvim-treesitter.configs' not found:
+	no field package.preload['nvim-treesitter.configs']
+	no file './nvim-treesitter/configs.lua'
+	no file '/home/runner/work/neovim/neovim/.deps/usr/share/luajit-2.1/nvim-treesitter/configs.lua'
+	no file '/usr/local/share/lua/5.1/nvim-treesitter/configs.lua'
+	no file '/usr/local/share/lua/5.1/nvim-treesitter/configs/init.lua'
+	no file '/home/runner/work/neovim/neovim/.deps/usr/share/lua/5.1/nvim-treesitter/configs.lua'
+	no file '/home/runner/work/neovim/neovim/.deps/usr/share/lua/5.1/nvim-treesitter/configs/init.lua'
+	no file './nvim-treesitter/configs.so'
+	no file '/usr/local/lib/lua/5.1/nvim-treesitter/configs.so'
+	no file '/home/runner/work/neovim/neovim/.deps/usr/lib/lua/5.1/nvim-treesitter/configs.so'
+	no file '/usr/local/lib/lua/5.1/loadall.so'
+	no file './nvim-treesitter.so'
+	no file '/usr/local/lib/lua/5.1/nvim-treesitter.so'
+	no file '/home/runner/work/neovim/neovim/.deps/usr/lib/lua/5.1/nvim-treesitter.so'
+	no file '/usr/local/lib/lua/5.1/loadall.so'
+stack traceback:
+	[C]: in function 'require'
+	/home/toor/.config/nvim/lua/plugins/treesitter.lua:1: in main chunk
+	[C]: in function 'require'
+	/home/toor/.config/nvim/plugin/pack.lua:56: in main chunk
+finished sourcing /home/toor/.config/nvim/plugin/pack.lua
+sourcing "/opt/nvim-linux-x86_64/share/nvim/runtime/plugin/gzip.vim"
+finished sourcing /opt/nvim-linux-x86_64/share/nvim/runtime/plugin/gzip.vim
+sourcing "/opt/nvim-linux-x86_64/share/nvim/runtime/plugin/matchit.vim"
+not found in 'packpath': "pack/*/start/matchit"
+line 3: sourcing "/opt/nvim-linux-x86_64/share/nvim/runtime/pack/dist/opt/matchit/plugin/matchit.vim"
+finished sourcing /opt/nvim-linux-x86_64/share/nvim/runtime/pack/dist/opt/matchit/plugin/matchit.vim
+continuing in /opt/nvim-linux-x86_64/share/nvim/runtime/plugin/matchit.vim
+finished sourcing /opt/nvim-linux-x86_64/share/nvim/runtime/plugin/matchit.vim
+sourcing "/opt/nvim-linux-x86_64/share/nvim/runtime/plugin/matchparen.vim"
+finished sourcing /opt/nvim-linux-x86_64/share/nvim/runtime/plugin/matchparen.vim
+sourcing "/opt/nvim-linux-x86_64/share/nvim/runtime/plugin/netrwPlugin.vim"
+not found in 'packpath': "pack/*/start/netrw"
+line 7: sourcing "/opt/nvim-linux-x86_64/share/nvim/runtime/pack/dist/opt/netrw/plugin/netrwPlugin.vim"
+finished sourcing /opt/nvim-linux-x86_64/share/nvim/runtime/pack/dist/opt/netrw/plugin/netrwPlugin.vim
+continuing in /opt/nvim-linux-x86_64/share/nvim/runtime/plugin/netrwPlugin.vim
+finished sourcing /opt/nvim-linux-x86_64/share/nvim/runtime/plugin/netrwPlugin.vim
+sourcing "/opt/nvim-linux-x86_64/share/nvim/runtime/plugin/rplugin.vim"
+finished sourcing /opt/nvim-linux-x86_64/share/nvim/runtime/plugin/rplugin.vim
+sourcing "/opt/nvim-linux-x86_64/share/nvim/runtime/plugin/tarPlugin.vim"
+finished sourcing /opt/nvim-linux-x86_64/share/nvim/runtime/plugin/tarPlugin.vim
+sourcing "/opt/nvim-linux-x86_64/share/nvim/runtime/plugin/tutor.vim"
+finished sourcing /opt/nvim-linux-x86_64/share/nvim/runtime/plugin/tutor.vim
+sourcing "/opt/nvim-linux-x86_64/share/nvim/runtime/plugin/zipPlugin.vim"
+finished sourcing /opt/nvim-linux-x86_64/share/nvim/runtime/plugin/zipPlugin.vim
+sourcing "/opt/nvim-linux-x86_64/share/nvim/runtime/plugin/editorconfig.lua"
+finished sourcing /opt/nvim-linux-x86_64/share/nvim/runtime/plugin/editorconfig.lua
+sourcing "/opt/nvim-linux-x86_64/share/nvim/runtime/plugin/man.lua"
+finished sourcing /opt/nvim-linux-x86_64/share/nvim/runtime/plugin/man.lua
+sourcing "/opt/nvim-linux-x86_64/share/nvim/runtime/plugin/net.lua"
+finished sourcing /opt/nvim-linux-x86_64/share/nvim/runtime/plugin/net.lua
+sourcing "/opt/nvim-linux-x86_64/share/nvim/runtime/plugin/osc52.lua"
+finished sourcing /opt/nvim-linux-x86_64/share/nvim/runtime/plugin/osc52.lua
+sourcing "/opt/nvim-linux-x86_64/share/nvim/runtime/plugin/shada.lua"
+finished sourcing /opt/nvim-linux-x86_64/share/nvim/runtime/plugin/shada.lua
+sourcing "/opt/nvim-linux-x86_64/share/nvim/runtime/plugin/spellfile.lua"
+finished sourcing /opt/nvim-linux-x86_64/share/nvim/runtime/plugin/spellfile.lua
+not found in 'packpath': "pack/*/start/*"
+not found in 'packpath': "start/*"
+not found in runtime path: "plugin/**/*"
+Reading ShaDa file "/home/toor/.local/state/nvim/shada/main.shada" info marks oldfiles
+Executing BufWinEnter Autocommands for "*"
+autocommand autocmd SafeState * ++once call s:Highlight_Matching_Pair()
+
+Executing BufEnter Autocommands for "*"
+autocommand <Lua 121: ~/.local/share/nvim/site/pack/core/opt/blink.lib/lua/blink/lib/config.lua:38>
+
+Executing BufEnter Autocommands for "*"
+autocommand lua require'lualine.components.branch.git_branch'.find_git_dir()
+
+autocommand lua require'lualine.components.diff.git_diff'.update_diff_args()
+
+Executing BufEnter Autocommands for "*"
+autocommand call v:lua.require'lualine'.refresh({'kind': 'window', 'place': ['statusline'], 'trigger': 'autocmd'})
+
+Executing BufEnter Autocommands for "*"
+autocommand <Lua 139: ~/.config/nvim/lua/plugins/lint.lua:12>
+
+Executing BufEnter Autocommands for "*"
+autocommand <Lua 141: ~/.local/share/nvim/site/pack/core/opt/snacks.nvim/lua/snacks/init.lua:190>
+
+Executing BufEnter Autocommands for "*"
+autocommand sil call s:LocalBrowse(expand("<amatch>"))
+
+Executing VimEnter Autocommands for "*"
+autocommand <Lua 80: vim/_core/defaults:952>
+
+autocommand <Lua 81: vim/_core/defaults:824>
+
+Executing VimEnter Autocommands for "*"
+autocommand sil call s:VimEnter(expand("<amatch>"))
+
+Executing UIEnter Autocommands for "*"
+autocommand <Lua 116: ~/.local/share/nvim/site/pack/core/opt/blink.lib/lua/blink/lib/log.lua:5>
+
+autocommand <Lua 119: ~/.local/share/nvim/site/pack/core/opt/blink.lib/lua/blink/lib/log.lua:299>
+
+Executing UIEnter Autocommands for "*"
+autocommand <Lua 143: ~/.local/share/nvim/site/pack/core/opt/snacks.nvim/lua/snacks/init.lua:190>
+
+Executing UIEnter Autocommands for "*"
+autocommand <Lua 156: /opt/nvim-linux-x86_64/share/nvim/runtime/plugin/osc52.lua:8>
+
+Executing SafeState Autocommands for "*"
+autocommand call s:Highlight_Matching_Pair()
+
+sourcing "nvim_exec2()"
+finished sourcing nvim_exec2()
+sourcing "nvim_exec2()"
+finished sourcing nvim_exec2()
+sourcing "nvim_exec2()"
+finished sourcing nvim_exec2()
+
+
+--- Terminal info --- {{{
+&term: tmux-256color
+using terminfo database
+
+Boolean capabilities:
+  back_color_erase: false
+  truecolor ('Tc' or 'RGB'): false
+  extended underline ('Su'): false
+
+Numeric capabilities: (-1 for unknown)
+  lines: 24
+  columns: 80
+  max_colors: 80
+
+String capabilities:
+  carriage_return                 = ^M
+  change_scroll_region            = ^[[%i%p1%d;%p2%dr
+  clear_screen                    = ^[[H^[[J
+  clr_eol                         = ^[[K
+  clr_eos                         = ^[[J
+  cursor_address                  = ^[[%i%p1%d;%p2%dH
+  cursor_down                     = ^@
+  cursor_invisible                = ^[[?25l
+  cursor_left                     = ^H
+  cursor_home                     = ^[[H
+  cursor_normal                   = ^[[34h^[[?25h
+  cursor_up                       = ^[M
+  cursor_right                    = ^[[C
+  delete_line                     = ^[[M
+  enter_blink_mode                = ^[[5m
+  enter_bold_mode                 = ^[[1m
+  enter_ca_mode                   = ^[[?1049h
+  enter_dim_mode                  = ^[[2m
+  enter_italics_mode              = ^[[3m
+  enter_reverse_mode              = ^[[7m
+  enter_secure_mode               = ^[[8m
+  enter_standout_mode             = ^[[7m
+  enter_underline_mode            = ^[[4m
+  exit_attribute_mode             = ^[[m^O
+  exit_ca_mode                    = ^[[?1049l
+  from_status_line                = ^G
+  insert_line                     = ^[[L
+  keypad_local                    = ^[[?1l^[>
+  keypad_xmit                     = ^[[?1h^[=
+  parm_delete_line                = ^[[%p1%dM
+  parm_down_cursor                = ^[[%p1%dB
+  parm_insert_line                = ^[[%p1%dL
+  parm_left_cursor                = ^[[%p1%dD
+  parm_right_cursor               = ^[[%p1%dC
+  parm_up_cursor                  = ^[[%p1%dA
+  set_a_background                = ^[[%?%p1%{8}%<%t4%p1%d%e%p1%{16}%<%t10%p1%{8}%-%d%e48;5;%p1%d%;m
+  set_a_foreground                = ^[[%?%p1%{8}%<%t3%p1%d%e%p1%{16}%<%t9%p1%{8}%-%d%e38;5;%p1%d%;m
+  set_attributes                  = ^[[0%?%p6%t;1%;%?%p2%t;4%;%?%p1%p3%|%t;7%;%?%p4%t;5%;%?%p5%t;2%;%?%p7%t;8%;m%?%p9%t^N%e^O%;
+  to_status_line                  = ^[]0;
+  reset_cursor_style (Se)         = ^[[2 q
+  set_cursor_style (Ss)           = ^[[%p1%d q
+  enter_strikethrough_mode (smxx) = ^[[9m
+  set_rgb_foreground (setrgbf)    = ^[[38;2;%p1%d;%p2%d;%p3%dm
+  set_rgb_background (setrgbb)    = ^[[48;2;%p1%d;%p2%d;%p3%dm
+  set_cursor_color (Cs)           = ^[]12;%p1%s^G
+  reset_cursor_color (Cr)         = ^[]112^G
+  set_underline_style (Smulx)     = ^[[4:%p1%dm
+  key_btab                        = ^[[Z
+  key_dc                          = ^[[3~, key_sdc = ^[[3;2~
+  key_end                         = ^[[4~, key_send = ^[[1;2F
+  key_home                        = ^[[1~, key_shome = ^[[1;2H
+  key_ic                          = ^[[2~, key_sic = ^[[2;2~
+  key_npage                       = ^[[6~
+  key_ppage                       = ^[[5~
+  key_left                        = ^[OD, key_sleft = ^[[1;2D
+  key_right                       = ^[OC, key_sright = ^[[1;2C
+  key_f2                          = ^[OQ
+  key_f3                          = ^[OR
+  key_f4                          = ^[OS
+  key_f5                          = ^[[15~
+  key_f6                          = ^[[17~
+  key_f7                          = ^[[18~
+  key_f8                          = ^[[19~
+  key_f9                          = ^[[20~
+  key_f10                         = ^[[21~
+  key_f11                         = ^[[23~
+  key_f12                         = ^[[24~
+  key_f13                         = ^[[1;2P
+  key_f14                         = ^[[1;2Q
+  key_f15                         = ^[[1;2R
+  key_f16                         = ^[[1;2S
+  key_f17                         = ^[[15;2~
+  key_f18                         = ^[[17;2~
+  key_f19                         = ^[[18;2~
+  key_f20                         = ^[[19;2~
+  key_f21                         = ^[[20;2~
+  key_f22                         = ^[[21;2~
+  key_f23                         = ^[[23;2~
+  key_f24                         = ^[[24;2~
+  key_f25                         = ^[[1;5P
+  key_f26                         = ^[[1;5Q
+  key_f27                         = ^[[1;5R
+  key_f28                         = ^[[1;5S
+  key_f29                         = ^[[15;5~
+  key_f30                         = ^[[17;5~
+  key_f31                         = ^[[18;5~
+  key_f32                         = ^[[19;5~
+  key_f33                         = ^[[20;5~
+  key_f34                         = ^[[21;5~
+  key_f35                         = ^[[23;5~
+  key_f36                         = ^[[24;5~
+  key_f37                         = ^[[1;6P
+  key_f38                         = ^[[1;6Q
+  key_f39                         = ^[[1;6R
+  key_f40                         = ^[[1;6S
+  key_f41                         = ^[[15;6~
+  key_f42                         = ^[[17;6~
+  key_f43                         = ^[[18;6~
+  key_f44                         = ^[[19;6~
+  key_f45                         = ^[[20;6~
+  key_f46                         = ^[[21;6~
+  key_f47                         = ^[[23;6~
+  key_f48                         = ^[[24;6~
+  key_f49                         = ^[[1;3P
+  key_f50                         = ^[[1;3Q
+  key_f51                         = ^[[1;3R
+  key_f52                         = ^[[1;3S
+  key_f53                         = ^[[15;3~
+  key_f54                         = ^[[17;3~
+  key_f55                         = ^[[18;3~
+  key_f56                         = ^[[19;3~
+  key_f57                         = ^[[20;3~
+  key_f58                         = ^[[21;3~
+  key_f59                         = ^[[23;3~
+  key_f60                         = ^[[24;3~
+  key_f61                         = ^[[1;4P
+  key_f62                         = ^[[1;4Q
+  key_f63                         = ^[[1;4R
+}}}
+
+Executing TermResponse Autocommands for "*"
+autocommand <Lua 119: /opt/nvim-linux-x86_64/share/nvim/runtime/plugin/osc52.lua:39>
+
+Executing VimLeavePre Autocommands for "*"
+autocommand <Lua 85: /opt/nvim-linux-x86_64/share/nvim/runtime/lua/vim/lsp.lua:1180>
+
+Writing ShaDa file "/home/toor/.local/state/nvim/shada/main.shada"
+Executing UILeave Autocommands for "*"
+autocommand <Lua 157: /opt/nvim-linux-x86_64/share/nvim/runtime/plugin/osc52.lua:99>
+
+sourcing "nvim_exec2()"
+finished sourcing nvim_exec2()
+Executing TermResponse Autocommands for "*"
+autocommand <Lua 79: vim/_core/defaults:919>
+
+Executing TermResponse Autocommands for "*"
+autocommand <Lua 79: vim/_core/defaults:919>
+
+sourcing "/opt/nvim-linux-x86_64/share/nvim/runtime/ftplugin.vim"
+finished sourcing /opt/nvim-linux-x86_64/share/nvim/runtime/ftplugin.vim
+sourcing "/opt/nvim-linux-x86_64/share/nvim/runtime/indent.vim"
+finished sourcing /opt/nvim-linux-x86_64/share/nvim/runtime/indent.vim
+could not source "/etc/xdg/xdg-ubuntu/nvim/sysinit.vim"
+could not source "/etc/xdg/nvim/sysinit.vim"
+could not source "$VIM/sysinit.vim"
+sourcing "/home/toor/.config/nvim/init.lua"
+finished sourcing /home/toor/.config/nvim/init.lua
+sourcing "/opt/nvim-linux-x86_64/share/nvim/runtime/filetype.lua"
+line 0: sourcing "nvim_exec2() called at /opt/nvim-linux-x86_64/share/nvim/runtime/filetype.lua:0"
+not found in runtime path: "ftdetect/*.{vim,lua}"
+finished sourcing nvim_exec2() called at /opt/nvim-linux-x86_64/share/nvim/runtime/filetype.lua:0
+continuing in /opt/nvim-linux-x86_64/share/nvim/runtime/filetype.lua
+finished sourcing /opt/nvim-linux-x86_64/share/nvim/runtime/filetype.lua
+sourcing "/opt/nvim-linux-x86_64/share/nvim/runtime/syntax/syntax.vim"
+line 20: sourcing "/opt/nvim-linux-x86_64/share/nvim/runtime/syntax/synload.vim"
+finished sourcing /opt/nvim-linux-x86_64/share/nvim/runtime/syntax/synload.vim
+continuing in /opt/nvim-linux-x86_64/share/nvim/runtime/syntax/syntax.vim
+Executing FileType Autocommands for "*"
+autocommand if !exists('b:ts_highlight') | 0verbose exe "set syntax=" . expand("<amatch>") | endif
+
+finished sourcing /opt/nvim-linux-x86_64/share/nvim/runtime/syntax/syntax.vim
+sourcing "/home/toor/.config/nvim/plugin/colors.lua"
+finished sourcing /home/toor/.config/nvim/plugin/colors.lua
+sourcing "/home/toor/.config/nvim/plugin/diagnostics.lua"
+finished sourcing /home/toor/.config/nvim/plugin/diagnostics.lua
+sourcing "/home/toor/.config/nvim/plugin/pack.lua"
+not found in 'packpath': "pack/*/start/gruvbox.nvim"
+not found in 'packpath': "pack/*/start/nvim-treesitter"
+line 0: sourcing "/home/toor/.local/share/nvim/site/pack/core/opt/nvim-treesitter/plugin/filetypes.lua"
+finished sourcing /home/toor/.local/share/nvim/site/pack/core/opt/nvim-treesitter/plugin/filetypes.lua
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "/home/toor/.local/share/nvim/site/pack/core/opt/nvim-treesitter/plugin/nvim-treesitter.lua"
+finished sourcing /home/toor/.local/share/nvim/site/pack/core/opt/nvim-treesitter/plugin/nvim-treesitter.lua
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "/home/toor/.local/share/nvim/site/pack/core/opt/nvim-treesitter/plugin/query_predicates.lua"
+finished sourcing /home/toor/.local/share/nvim/site/pack/core/opt/nvim-treesitter/plugin/query_predicates.lua
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+not found in 'packpath': "pack/*/start/plenary.nvim"
+line 0: sourcing "/home/toor/.local/share/nvim/site/pack/core/opt/plenary.nvim/plugin/plenary.vim"
+finished sourcing /home/toor/.local/share/nvim/site/pack/core/opt/plenary.nvim/plugin/plenary.vim
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+not found in 'packpath': "pack/*/start/telescope.nvim"
+line 0: sourcing "/home/toor/.local/share/nvim/site/pack/core/opt/telescope.nvim/plugin/telescope.lua"
+finished sourcing /home/toor/.local/share/nvim/site/pack/core/opt/telescope.nvim/plugin/telescope.lua
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+not found in 'packpath': "pack/*/start/vim-fugitive"
+line 0: sourcing "/home/toor/.local/share/nvim/site/pack/core/opt/vim-fugitive/plugin/fugitive.vim"
+finished sourcing /home/toor/.local/share/nvim/site/pack/core/opt/vim-fugitive/plugin/fugitive.vim
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "/home/toor/.local/share/nvim/site/pack/core/opt/vim-fugitive/ftdetect/fugitive.vim"
+finished sourcing /home/toor/.local/share/nvim/site/pack/core/opt/vim-fugitive/ftdetect/fugitive.vim
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+not found in 'packpath': "pack/*/start/gitsigns.nvim"
+line 0: sourcing "/home/toor/.local/share/nvim/site/pack/core/opt/gitsigns.nvim/plugin/gitsigns.lua"
+finished sourcing /home/toor/.local/share/nvim/site/pack/core/opt/gitsigns.nvim/plugin/gitsigns.lua
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+not found in 'packpath': "pack/*/start/undotree"
+line 0: sourcing "/home/toor/.local/share/nvim/site/pack/core/opt/undotree/plugin/undotree.vim"
+finished sourcing /home/toor/.local/share/nvim/site/pack/core/opt/undotree/plugin/undotree.vim
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+not found in 'packpath': "pack/*/start/trouble.nvim"
+not found in 'packpath': "pack/*/start/snacks.nvim"
+line 0: sourcing "/home/toor/.local/share/nvim/site/pack/core/opt/snacks.nvim/plugin/snacks.lua"
+finished sourcing /home/toor/.local/share/nvim/site/pack/core/opt/snacks.nvim/plugin/snacks.lua
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+not found in 'packpath': "pack/*/start/blink.lib"
+not found in 'packpath': "pack/*/start/blink.cmp"
+line 0: sourcing "/home/toor/.local/share/nvim/site/pack/core/opt/blink.cmp/plugin/blink-cmp.lua"
+finished sourcing /home/toor/.local/share/nvim/site/pack/core/opt/blink.cmp/plugin/blink-cmp.lua
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+not found in 'packpath': "pack/*/start/toggleterm.nvim"
+not found in 'packpath': "pack/*/start/conform.nvim"
+line 0: sourcing "/home/toor/.local/share/nvim/site/pack/core/opt/conform.nvim/plugin/conform.lua"
+finished sourcing /home/toor/.local/share/nvim/site/pack/core/opt/conform.nvim/plugin/conform.lua
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+not found in 'packpath': "pack/*/start/kubectl.nvim"
+not found in 'packpath': "pack/*/start/nvim-lint"
+not found in 'packpath': "pack/*/start/lualine.nvim"
+not found in 'packpath': "pack/*/start/zen-mode.nvim"
+line 0: sourcing "/home/toor/.local/share/nvim/site/pack/core/opt/zen-mode.nvim/plugin/zen-mode.vim"
+finished sourcing /home/toor/.local/share/nvim/site/pack/core/opt/zen-mode.nvim/plugin/zen-mode.vim
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "/home/toor/.local/share/nvim/site/pack/core/opt/gruvbox.nvim/colors/gruvbox.lua"
+finished sourcing /home/toor/.local/share/nvim/site/pack/core/opt/gruvbox.nvim/colors/gruvbox.lua
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+Executing ColorScheme Autocommands for "*"
+autocommand <Lua 106: ~/.local/share/nvim/site/pack/core/opt/gitsigns.nvim/lua/gitsigns/highlight.lua:298>
+
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+--- Autocommands ---
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+--- Autocommands ---
+lualine  BufEnter
+    *         lua require'lualine.components.branch.git_branch'.find_git_dir()
+	Last set from ~/.local/share/nvim/site/pack/core/opt/lualine.nvim/lua/lualine/utils/utils.lua line 98
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+--- Autocommands ---
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+--- Autocommands ---
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+line 0: sourcing "nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0"
+finished sourcing nvim_exec2() called at /home/toor/.config/nvim/plugin/pack.lua:0
+continuing in /home/toor/.config/nvim/plugin/pack.lua
+                                                     Error in /home/toor/.config/nvim/plugin/pack.lua:
+E5113: Lua chunk: /home/toor/.config/nvim/lua/plugins/treesitter.lua:1: module 'nvim-treesitter.configs' not found:
+	no field package.preload['nvim-treesitter.configs']
+	no file './nvim-treesitter/configs.lua'
+	no file '/home/runner/work/neovim/neovim/.deps/usr/share/luajit-2.1/nvim-treesitter/configs.lua'
+	no file '/usr/local/share/lua/5.1/nvim-treesitter/configs.lua'
+	no file '/usr/local/share/lua/5.1/nvim-treesitter/configs/init.lua'
+	no file '/home/runner/work/neovim/neovim/.deps/usr/share/lua/5.1/nvim-treesitter/configs.lua'
+	no file '/home/runner/work/neovim/neovim/.deps/usr/share/lua/5.1/nvim-treesitter/configs/init.lua'
+	no file './nvim-treesitter/configs.so'
+	no file '/usr/local/lib/lua/5.1/nvim-treesitter/configs.so'
+	no file '/home/runner/work/neovim/neovim/.deps/usr/lib/lua/5.1/nvim-treesitter/configs.so'
+	no file '/usr/local/lib/lua/5.1/loadall.so'
+	no file './nvim-treesitter.so'
+	no file '/usr/local/lib/lua/5.1/nvim-treesitter.so'
+	no file '/home/runner/work/neovim/neovim/.deps/usr/lib/lua/5.1/nvim-treesitter.so'
+	no file '/usr/local/lib/lua/5.1/loadall.so'
+stack traceback:
+	[C]: in function 'require'
+	/home/toor/.config/nvim/lua/plugins/treesitter.lua:1: in main chunk
+	[C]: in function 'require'
+	/home/toor/.config/nvim/plugin/pack.lua:56: in main chunk
+finished sourcing /home/toor/.config/nvim/plugin/pack.lua
+sourcing "/opt/nvim-linux-x86_64/share/nvim/runtime/plugin/gzip.vim"
+finished sourcing /opt/nvim-linux-x86_64/share/nvim/runtime/plugin/gzip.vim
+sourcing "/opt/nvim-linux-x86_64/share/nvim/runtime/plugin/matchit.vim"
+not found in 'packpath': "pack/*/start/matchit"
+line 3: sourcing "/opt/nvim-linux-x86_64/share/nvim/runtime/pack/dist/opt/matchit/plugin/matchit.vim"
+finished sourcing /opt/nvim-linux-x86_64/share/nvim/runtime/pack/dist/opt/matchit/plugin/matchit.vim
+continuing in /opt/nvim-linux-x86_64/share/nvim/runtime/plugin/matchit.vim
+finished sourcing /opt/nvim-linux-x86_64/share/nvim/runtime/plugin/matchit.vim
+sourcing "/opt/nvim-linux-x86_64/share/nvim/runtime/plugin/matchparen.vim"
+finished sourcing /opt/nvim-linux-x86_64/share/nvim/runtime/plugin/matchparen.vim
+sourcing "/opt/nvim-linux-x86_64/share/nvim/runtime/plugin/netrwPlugin.vim"
+not found in 'packpath': "pack/*/start/netrw"
+line 7: sourcing "/opt/nvim-linux-x86_64/share/nvim/runtime/pack/dist/opt/netrw/plugin/netrwPlugin.vim"
+finished sourcing /opt/nvim-linux-x86_64/share/nvim/runtime/pack/dist/opt/netrw/plugin/netrwPlugin.vim
+continuing in /opt/nvim-linux-x86_64/share/nvim/runtime/plugin/netrwPlugin.vim
+finished sourcing /opt/nvim-linux-x86_64/share/nvim/runtime/plugin/netrwPlugin.vim
+sourcing "/opt/nvim-linux-x86_64/share/nvim/runtime/plugin/rplugin.vim"
+finished sourcing /opt/nvim-linux-x86_64/share/nvim/runtime/plugin/rplugin.vim
+sourcing "/opt/nvim-linux-x86_64/share/nvim/runtime/plugin/tarPlugin.vim"
+finished sourcing /opt/nvim-linux-x86_64/share/nvim/runtime/plugin/tarPlugin.vim
+sourcing "/opt/nvim-linux-x86_64/share/nvim/runtime/plugin/tutor.vim"
+finished sourcing /opt/nvim-linux-x86_64/share/nvim/runtime/plugin/tutor.vim
+sourcing "/opt/nvim-linux-x86_64/share/nvim/runtime/plugin/zipPlugin.vim"
+finished sourcing /opt/nvim-linux-x86_64/share/nvim/runtime/plugin/zipPlugin.vim
+sourcing "/opt/nvim-linux-x86_64/share/nvim/runtime/plugin/editorconfig.lua"
+finished sourcing /opt/nvim-linux-x86_64/share/nvim/runtime/plugin/editorconfig.lua
+sourcing "/opt/nvim-linux-x86_64/share/nvim/runtime/plugin/man.lua"
+finished sourcing /opt/nvim-linux-x86_64/share/nvim/runtime/plugin/man.lua
+sourcing "/opt/nvim-linux-x86_64/share/nvim/runtime/plugin/net.lua"
+finished sourcing /opt/nvim-linux-x86_64/share/nvim/runtime/plugin/net.lua
+sourcing "/opt/nvim-linux-x86_64/share/nvim/runtime/plugin/osc52.lua"
+finished sourcing /opt/nvim-linux-x86_64/share/nvim/runtime/plugin/osc52.lua
+sourcing "/opt/nvim-linux-x86_64/share/nvim/runtime/plugin/shada.lua"
+finished sourcing /opt/nvim-linux-x86_64/share/nvim/runtime/plugin/shada.lua
+sourcing "/opt/nvim-linux-x86_64/share/nvim/runtime/plugin/spellfile.lua"
+finished sourcing /opt/nvim-linux-x86_64/share/nvim/runtime/plugin/spellfile.lua
+not found in 'packpath': "pack/*/start/*"
+not found in 'packpath': "start/*"
+not found in runtime path: "plugin/**/*"
+Reading ShaDa file "/home/toor/.local/state/nvim/shada/main.shada" info marks oldfiles
+Executing BufWinEnter Autocommands for "*"
+autocommand autocmd SafeState * ++once call s:Highlight_Matching_Pair()
+
+Executing BufEnter Autocommands for "*"
+autocommand <Lua 121: ~/.local/share/nvim/site/pack/core/opt/blink.lib/lua/blink/lib/config.lua:38>
+
+Executing BufEnter Autocommands for "*"
+autocommand lua require'lualine.components.branch.git_branch'.find_git_dir()
+
+autocommand lua require'lualine.components.diff.git_diff'.update_diff_args()
+
+Executing BufEnter Autocommands for "*"
+autocommand call v:lua.require'lualine'.refresh({'kind': 'window', 'place': ['statusline'], 'trigger': 'autocmd'})
+
+Executing BufEnter Autocommands for "*"
+autocommand <Lua 139: ~/.config/nvim/lua/plugins/lint.lua:12>
+
+Executing BufEnter Autocommands for "*"
+autocommand <Lua 140: ~/.local/share/nvim/site/pack/core/opt/snacks.nvim/lua/snacks/init.lua:190>
+
+Executing BufEnter Autocommands for "*"
+autocommand sil call s:LocalBrowse(expand("<amatch>"))
+
+Executing VimEnter Autocommands for "*"
+autocommand <Lua 80: vim/_core/defaults:952>
+
+autocommand <Lua 81: vim/_core/defaults:824>
+
+Executing VimEnter Autocommands for "*"
+autocommand sil call s:VimEnter(expand("<amatch>"))
+
+Executing UIEnter Autocommands for "*"
+autocommand <Lua 116: ~/.local/share/nvim/site/pack/core/opt/blink.lib/lua/blink/lib/log.lua:5>
+
+autocommand <Lua 119: ~/.local/share/nvim/site/pack/core/opt/blink.lib/lua/blink/lib/log.lua:299>
+
+Executing UIEnter Autocommands for "*"
+autocommand <Lua 143: ~/.local/share/nvim/site/pack/core/opt/snacks.nvim/lua/snacks/init.lua:190>
+
+Executing UIEnter Autocommands for "*"
+autocommand <Lua 156: /opt/nvim-linux-x86_64/share/nvim/runtime/plugin/osc52.lua:8>
+
+Executing SafeState Autocommands for "*"
+autocommand call s:Highlight_Matching_Pair()
+
+sourcing "nvim_exec2()"
+finished sourcing nvim_exec2()
+sourcing "nvim_exec2()"
+finished sourcing nvim_exec2()
+sourcing "nvim_exec2()"
+finished sourcing nvim_exec2()
+
+
+--- Terminal info --- {{{
+&term: tmux-256color
+using terminfo database
+
+Boolean capabilities:
+  back_color_erase: false
+  truecolor ('Tc' or 'RGB'): false
+  extended underline ('Su'): false
+
+Numeric capabilities: (-1 for unknown)
+  lines: 24
+  columns: 80
+  max_colors: 80
+
+String capabilities:
+  carriage_return                 = ^M
+  change_scroll_region            = ^[[%i%p1%d;%p2%dr
+  clear_screen                    = ^[[H^[[J
+  clr_eol                         = ^[[K
+  clr_eos                         = ^[[J
+  cursor_address                  = ^[[%i%p1%d;%p2%dH
+  cursor_down                     = ^@
+  cursor_invisible                = ^[[?25l
+  cursor_left                     = ^H
+  cursor_home                     = ^[[H
+  cursor_normal                   = ^[[34h^[[?25h
+  cursor_up                       = ^[M
+  cursor_right                    = ^[[C
+  delete_line                     = ^[[M
+  enter_blink_mode                = ^[[5m
+  enter_bold_mode                 = ^[[1m
+  enter_ca_mode                   = ^[[?1049h
+  enter_dim_mode                  = ^[[2m
+  enter_italics_mode              = ^[[3m
+  enter_reverse_mode              = ^[[7m
+  enter_secure_mode               = ^[[8m
+  enter_standout_mode             = ^[[7m
+  enter_underline_mode            = ^[[4m
+  exit_attribute_mode             = ^[[m^O
+  exit_ca_mode                    = ^[[?1049l
+  from_status_line                = ^G
+  insert_line                     = ^[[L
+  keypad_local                    = ^[[?1l^[>
+  keypad_xmit                     = ^[[?1h^[=
+  parm_delete_line                = ^[[%p1%dM
+  parm_down_cursor                = ^[[%p1%dB
+  parm_insert_line                = ^[[%p1%dL
+  parm_left_cursor                = ^[[%p1%dD
+  parm_right_cursor               = ^[[%p1%dC
+  parm_up_cursor                  = ^[[%p1%dA
+  set_a_background                = ^[[%?%p1%{8}%<%t4%p1%d%e%p1%{16}%<%t10%p1%{8}%-%d%e48;5;%p1%d%;m
+  set_a_foreground                = ^[[%?%p1%{8}%<%t3%p1%d%e%p1%{16}%<%t9%p1%{8}%-%d%e38;5;%p1%d%;m
+  set_attributes                  = ^[[0%?%p6%t;1%;%?%p2%t;4%;%?%p1%p3%|%t;7%;%?%p4%t;5%;%?%p5%t;2%;%?%p7%t;8%;m%?%p9%t^N%e^O%;
+  to_status_line                  = ^[]0;
+  reset_cursor_style (Se)         = ^[[2 q
+  set_cursor_style (Ss)           = ^[[%p1%d q
+  enter_strikethrough_mode (smxx) = ^[[9m
+  set_rgb_foreground (setrgbf)    = ^[[38;2;%p1%d;%p2%d;%p3%dm
+  set_rgb_background (setrgbb)    = ^[[48;2;%p1%d;%p2%d;%p3%dm
+  set_cursor_color (Cs)           = ^[]12;%p1%s^G
+  reset_cursor_color (Cr)         = ^[]112^G
+  set_underline_style (Smulx)     = ^[[4:%p1%dm
+  key_btab                        = ^[[Z
+  key_dc                          = ^[[3~, key_sdc = ^[[3;2~
+  key_end                         = ^[[4~, key_send = ^[[1;2F
+  key_home                        = ^[[1~, key_shome = ^[[1;2H
+  key_ic                          = ^[[2~, key_sic = ^[[2;2~
+  key_npage                       = ^[[6~
+  key_ppage                       = ^[[5~
+  key_left                        = ^[OD, key_sleft = ^[[1;2D
+  key_right                       = ^[OC, key_sright = ^[[1;2C
+  key_f2                          = ^[OQ
+  key_f3                          = ^[OR
+  key_f4                          = ^[OS
+  key_f5                          = ^[[15~
+  key_f6                          = ^[[17~
+  key_f7                          = ^[[18~
+  key_f8                          = ^[[19~
+  key_f9                          = ^[[20~
+  key_f10                         = ^[[21~
+  key_f11                         = ^[[23~
+  key_f12                         = ^[[24~
+  key_f13                         = ^[[1;2P
+  key_f14                         = ^[[1;2Q
+  key_f15                         = ^[[1;2R
+  key_f16                         = ^[[1;2S
+  key_f17                         = ^[[15;2~
+  key_f18                         = ^[[17;2~
+  key_f19                         = ^[[18;2~
+  key_f20                         = ^[[19;2~
+  key_f21                         = ^[[20;2~
+  key_f22                         = ^[[21;2~
+  key_f23                         = ^[[23;2~
+  key_f24                         = ^[[24;2~
+  key_f25                         = ^[[1;5P
+  key_f26                         = ^[[1;5Q
+  key_f27                         = ^[[1;5R
+  key_f28                         = ^[[1;5S
+  key_f29                         = ^[[15;5~
+  key_f30                         = ^[[17;5~
+  key_f31                         = ^[[18;5~
+  key_f32                         = ^[[19;5~
+  key_f33                         = ^[[20;5~
+  key_f34                         = ^[[21;5~
+  key_f35                         = ^[[23;5~
+  key_f36                         = ^[[24;5~
+  key_f37                         = ^[[1;6P
+  key_f38                         = ^[[1;6Q
+  key_f39                         = ^[[1;6R
+  key_f40                         = ^[[1;6S
+  key_f41                         = ^[[15;6~
+  key_f42                         = ^[[17;6~
+  key_f43                         = ^[[18;6~
+  key_f44                         = ^[[19;6~
+  key_f45                         = ^[[20;6~
+  key_f46                         = ^[[21;6~
+  key_f47                         = ^[[23;6~
+  key_f48                         = ^[[24;6~
+  key_f49                         = ^[[1;3P
+  key_f50                         = ^[[1;3Q
+  key_f51                         = ^[[1;3R
+  key_f52                         = ^[[1;3S
+  key_f53                         = ^[[15;3~
+  key_f54                         = ^[[17;3~
+  key_f55                         = ^[[18;3~
+  key_f56                         = ^[[19;3~
+  key_f57                         = ^[[20;3~
+  key_f58                         = ^[[21;3~
+  key_f59                         = ^[[23;3~
+  key_f60                         = ^[[24;3~
+  key_f61                         = ^[[1;4P
+  key_f62                         = ^[[1;4Q
+  key_f63                         = ^[[1;4R
+}}}
+
+Executing TermResponse Autocommands for "*"
+autocommand <Lua 119: /opt/nvim-linux-x86_64/share/nvim/runtime/plugin/osc52.lua:39>
+
+Executing ModeChanged Autocommands for "*"
+autocommand <Lua 120: ~/.local/share/nvim/site/pack/core/opt/blink.lib/lua/blink/lib/config.lua:34>
+
+Executing ModeChanged Autocommands for "*"
+autocommand call v:lua.require'lualine'.refresh({'kind': 'window', 'place': ['statusline'], 'trigger': 'autocmd'})
+
+
+Executing VimLeavePre Autocommands for "*"
+autocommand <Lua 85: /opt/nvim-linux-x86_64/share/nvim/runtime/lua/vim/lsp.lua:1180>
+
+Writing ShaDa file "/home/toor/.local/state/nvim/shada/main.shada"
+Executing UILeave Autocommands for "*"
+autocommand <Lua 157: /opt/nvim-linux-x86_64/share/nvim/runtime/plugin/osc52.lua:99>
